@@ -16,6 +16,8 @@ Experience with databases
 Familiarity with writing queries using SQL is recommended
 A Google Cloud Platform account is recommended (sign up for a free trial at https://cloud.google.com/free/ if you don’t have an account)
 Resources
-The GitHub repository for this course is at https://github.com/cloudacademy/bigquery-intro.
+
+
+[GitHub Repository](https://github.com/cloudacademy/bigquery-intro).
 
 
