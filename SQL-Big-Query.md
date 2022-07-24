@@ -18,6 +18,6 @@ A Google Cloud Platform account is recommended (sign up for a free trial at http
 Resources
 
 
-[GitHub Repository](https://github.com/cloudacademy/bigquery-intro).
+[GitHub Repository](https://github.com/ThaliewInc/SQL-BigQuery).
 
 
