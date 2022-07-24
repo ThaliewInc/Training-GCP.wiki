@@ -5,31 +5,38 @@ Google Data Studio is an application for creating reports and dashboards using t
 
 In this training course, you will learn how to use Data Studio console to generate and connect report to a BigQuery dataset, visualize it with charts and graphs, and to make data-driven decisions.
 
-## # Learning Objectives
+## Learning Objectives
+1. Create a report in Data Studio
+2. Connect a Data Studio report to a BigQuery dataset
+3. Share a Data Studio report with appropriate levels of access
+4. Explain the differences between Data Studio and Cloud Datalab
 
-1. Understand the foundational components of BigQuery for reporting and data analysis
-2. Learn how to write SQL syntax including a range of statements and functions to query data sets. 
-3. Run a query using standard SQL Queries in BigQuery to accelerate data analysis.
-4. Load data into BigQuery using differents types of files at a time
-5. Export data from BigQuery using Google Cloud Storage
-
-
-### Intended Audience
-Any person interested in analyzing data on Google Cloud Platform
+## Intended Audience
+Data professionals, especially those who work with big data
 
 ### Prerequisites
-Basic knowledge with databases
+Experience with BigQuery
+
 
 [Google Cloud Platform account - sign up with free trial account](https://cloud.google.com/free/)
 
 [GitHub Repository - Readme SQL Bigquery](https://github.com/ThaliewInc/Training-GCP/blob/main/README-SQLBigQuery.md).
 
 ## Contents
-* Interface walkthrough
-* Overview of Tables/Columns and Writing Queries
-* Data Types
-* Range of SQL statements e.g SELECT, WHERE, ORDER BY, GROUP BY and more ● Basic SQL Analytics Functions e.g MIN(), MAX(), AVG(), SUM(), COUNT()
-* Group by
-* Calculate (Aggregate analytical functions)
-* Join multiple tables together with JOIN and LEFT JOIN
+Module 1
+* Creating bar, pie, area, and scatter charts
+* Best practices for using data from various sources to create a single dashboard ● Building interactive dashboards
+* Filtering reports and adding controls to them
+* Combining data sources into one, cohesive report
+* Understanding the aggregation and level of detail in the reports
+* Exporting and sharing their reports
+Module 2
+* Google BigQuery for Google Data Studio
+* Build advanced dashboards with pivot tables and use the "Expand-collapse" function
+* Connect and blend data sources
+* Create custom dimensions with conditional expressions (CASE + REGEXP_MATCH + IN)
+* Explore dashboard design and conditional formatting
+* Create time series with rolling dates and interaction ﬁlters
+* Customising diﬀerent types of charts in Google Data Studio, such as tables and interactive funnel visualisations
+* Forming calculated dimensions and metrics on gathered data ● Data Studio Explorer
 
