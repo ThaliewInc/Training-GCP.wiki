@@ -14,11 +14,13 @@ Thaliew,Inc has prepared this course that you can follow with the instructor's s
 5. Export data from BigQuery using Google Cloud Storage
 
 
-Intended Audience
-Anyone who is interested in analyzing data on Google Cloud Platform
-Prerequisites
-Experience with databases
-Familiarity with writing queries using SQL is recommended
+### Intended Audience
+Any person interested in analyzing data on Google Cloud Platform
+
+### Prerequisites
+Basic knowledge with databases
+
+
 A Google Cloud Platform account is recommended (sign up for a free trial at https://cloud.google.com/free/ if you don’t have an account)
 Resources
 
