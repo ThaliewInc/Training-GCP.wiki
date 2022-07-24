@@ -6,9 +6,14 @@ BigQuery is Google’s managed data warehouse in the cloud. It has a excellence 
 Thaliew,Inc has prepared this course that you can follow with the instructor's support. You do not need to have prior knowledge working with SQL, databases and Google Cloud Platform because we are going to teach you from Zero to be an expert.
 
 ## # Learning Objectives
-Load data into BigQuery using files or by streaming one record at a time
-Run a query using standard SQL and save your results to a table
-Export data from BigQuery using Google Cloud Storage
+
+1. Understand the foundational components of BigQuery for reporting and data analysis
+2. Learn how to write SQL syntax including a range of statements and functions to query data sets. 
+3. Run a query using standard SQL Queries in BigQuery to accelerate data analysis.
+4. Load data into BigQuery using differents types of files at a time
+5. Export data from BigQuery using Google Cloud Storage
+
+
 Intended Audience
 Anyone who is interested in analyzing data on Google Cloud Platform
 Prerequisites
