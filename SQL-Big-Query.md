@@ -22,7 +22,7 @@ Basic knowledge with databases
 
 [Google Cloud Platform account - sign up with free trial account](https://cloud.google.com/free/)
 
-[GitHub Repository](https://github.com/ThaliewInc/Training-GCP/blob/main/README-SQLBigQuery.md).
+[GitHub Repository - Readme SQL Bigquery](https://github.com/ThaliewInc/Training-GCP/blob/main/README-SQLBigQuery.md).
 
 ## Contents
 * Interface walkthrough
