@@ -30,6 +30,7 @@ Module 1
 * Combining data sources into one, cohesive report
 * Understanding the aggregation and level of detail in the reports
 * Exporting and sharing their reports
+
 Module 2
 * Google BigQuery for Google Data Studio
 * Build advanced dashboards with pivot tables and use the "Expand-collapse" function
