@@ -24,4 +24,13 @@ Basic knowledge with databases
 
 [GitHub Repository](https://github.com/ThaliewInc/SQL-BigQuery).
 
+## Contents
+* ● Interface walkthrough
+* ● Overview of Tables/Columns and Writing Queries
+* ● Data Types
+* ● Range of SQL statements e.g SELECT, WHERE, ORDER BY, GROUP BY and more ● Basic SQL Analytics Functions e.g MIN(), MAX(), AVG(), SUM(), COUNT()
+* ● Group by
+* ● Calculate (Aggregate analytical functions)
+* ● Join multiple tables together with JOIN and LEFT JOIN
+
 
